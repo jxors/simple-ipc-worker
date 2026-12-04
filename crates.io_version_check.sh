@@ -1,6 +1,6 @@
 #! /bin/bash
 
-# Usage: crates.io_version_check.sh blzde || cargo publish ...
+# Usage: crates.io_version_check.sh simple-ipc-worker || cargo publish ...
 
 PROJECT=$1
 LOCAL_VERSION=$(cargo tree -p $PROJECT | head -n 1 | cut -d ' ' -f2 | tail -c +2)

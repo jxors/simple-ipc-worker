@@ -10,4 +10,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Package
-        run: ./crates.io_version_check.sh blzde || cargo publish -p blzde --token ${{ secrets.CRATES_IO_API_TOKEN }}
+        run: ./crates.io_version_check.sh simple-ipc-worker || cargo publish -p simple-ipc-worker --token ${{ secrets.CRATES_IO_API_TOKEN }}
