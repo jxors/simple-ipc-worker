@@ -2,6 +2,8 @@
 name = "simple-ipc-worker"
 version = "0.1.0"
 edition = "2024"
+license = "AGPL-3.0-or-later"
+description = "Boilerplate to run work in worker processes. Implements IPC, automatic periodic restarts, and retries."
 
 [dependencies]
 libc = "0.2.155"
